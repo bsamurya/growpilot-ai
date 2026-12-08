@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+!.env.production.example
+node_modules/
+.next/
+out/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
